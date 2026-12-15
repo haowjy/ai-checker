@@ -292,7 +292,7 @@ class CliSubprocessTests(unittest.TestCase):
             self.assertEqual(ok_res.returncode, 0, ok_res.stderr)
             info = json.loads(ok_res.stdout)
             self.assertEqual(info["backend"], "meld")
-            self.assertEqual(info["cache"], "/fake/cache/meld")
+            self.assertEqual(Path(info["cache"]), Path("/fake/cache/meld"))
             self.assertEqual(Path(info["python"]).parent.resolve(), venv_py.parent.resolve())
 
 
