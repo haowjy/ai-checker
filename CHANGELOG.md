@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-15
+
 - Fix Windows path separator comparison in `test_reexec_into_external_venv_and_status_codes`.
 
 ## [0.1.0] - 2026-12-14
