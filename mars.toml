@@ -1,0 +1,13 @@
+[package]
+name = "ai-checker"
+version = "0.1.0"
+description = "Static AI-cadence checking skills for writing projects. Local MELD now; other checkers later."
+schema = 1
+requires-mars = ">=0.20.0"
+
+[settings]
+targets = [
+    ".claude",
+    ".codex",
+]
+models_cache_ttl_hours = 24

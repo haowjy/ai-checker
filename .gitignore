@@ -1,0 +1,13 @@
+.DS_Store
+/.mars/
+/.meridian/
+/.design/
+/.agents/
+/.claude/
+/.cursor/
+/.codex/
+/.opencode/
+mars.lock
+__pycache__/
+*.pyc
+.venv/
