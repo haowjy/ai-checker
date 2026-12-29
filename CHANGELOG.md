@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- `ai-checker` is no longer listed in every chat (`model-invocable: false`). Agents that name it, and writers who run it, still can.
+
 ## [0.1.1] - 2026-12-15
 
 - Fix Windows path separator comparison in `test_reexec_into_external_venv_and_status_codes`.
