@@ -1,7 +1,7 @@
 ---
 name: ai-checker
 description: "Load when checking whether prose reads as AI-written: the user asks, or during a polish or critique pass on a draft or post. Flags paragraphs and phrases to re-read; needs a shell."
-model-invocable: true
+model-invocable: false
 metadata:
   type: reference
 ---
