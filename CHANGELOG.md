@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-29
+
 ### Changed
 - `ai-checker` is no longer listed in every chat (`model-invocable: false`). Agents that name it, and writers who run it, still can.
 
